@@ -24,7 +24,6 @@ I'm a big believer in continuous learning. My current focus is on expanding my s
 
 ### 📬 Connect with Me
 
-* **Website:** www.audio-soul.com
 * **Email:** timo.dworog@gmail.com
 
 I'm always open to new ideas and collaborations, so feel free to reach out!
